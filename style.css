@@ -1,0 +1,92 @@
+ *{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+ } 
+ html, body {
+    height: 100%;
+}
+
+ body{
+    display: flex;
+    flex-direction: column;
+    background-color: #EEF4FA;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+ }
+ .card{
+   margin-top: 30px;
+    display: flex;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    width: 28%;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+
+    background-color: #ffffff;
+    /* border: 2px solid black; */
+    border-radius: 10px ;
+    text-align: center;
+    gap: 10px;
+ }
+ #Reviews{
+    font-size: 50px;
+ }
+ .image{
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 10px;
+ }
+ img{
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   object-position: center;
+ }
+ #job{
+    color: #0c96ff;
+   }
+#description{
+   margin-top: 20px;
+  }
+  .arrows span {
+    font-size: 50px;
+    color: #80c9ff;
+    cursor: pointer;
+    padding: 0 10px;
+  }
+
+  #SurpriseBtn{
+     padding: 10px 15px;
+     font-size: 20px;
+     border: 2px solid #C0D6EA;
+     background-color:#E8F5FE ;
+     border-radius: 10px;
+  }
+ 
+  @media (min-width: 766px) {
+   .card{
+      width: 60%;
+   }
+
+  }
+  
+  @media (max-width: 428px) {
+   .card{
+      width: 90%;
+   }
+  
+  }
+  @media (min-width: 1030px) {
+   .card{
+      width: 30%;
+   }
+  
+  }
+
